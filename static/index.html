@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Shelfwise - Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="topbar">
+    <div class="logo"><span class="red">Shelf</span><span class="white">wise</span></div>
+    <div class="nav-right">
+      <a href="/login.html">Admin Login</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Welcome to ShelfWise</h1>
+    <p>Browse available books</p>
+  </section>
+
+  <section id="books" class="container cards"></section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about container" style="margin-top:30px; padding:20px; background:rgba(0,0,0,0.45); border-radius:10px;">
+    <h2>About Us</h2>
+    <p><strong>Ratan Tata Maharashtra State Skills University</strong></p>
+    <p>Team Members:</p>
+    <ul>
+      <li>Md. Abdullah Mahmood</li>
+      <li>Prathamesh More</li>
+    </ul>
+    <p>ShelfWise is a simple, modern library management interface built for academic demonstration. Admins manage books and borrower records from the admin panel.</p>
+  </section>
+
+  <script src="/js/app.js"></script>
+  <script>
+    window.app.loadBooks(false);
+  </script>
+</body>
+</html>

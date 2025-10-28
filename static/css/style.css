@@ -1,0 +1,39 @@
+/* style.css */
+:root{
+  --bg-img: url('/images/default-bg.jpg'); /* optional, you can add image */
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, Roboto, Arial, sans-serif;
+  color:#fff;
+  background: 
+    linear-gradient(180deg, rgb(15, 23, 36) 0%, rgba(11, 18, 32, 0.433) 100%),
+    var(--bg-img);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  min-height:100vh;
+}
+.topbar{
+  display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:rgba(0,0,0,0.4);
+}
+.logo{font-weight:700;font-size:20px}
+.logo .red{color:#ff0000}
+.logo .white{color:#fff;margin-left:4px}
+.nav-right a{color:#fff;margin-left:10px;text-decoration:none}
+.hero{padding:40px 20px;text-align:center}
+.container{padding:20px;max-width:1000px;margin:0 auto}
+.cards{display:flex;flex-wrap:wrap;gap:12px}
+.card, .book-card{
+  background:linear-gradient(180deg,rgba(255,255,255,0.03),rgba(0,0,0,0.1));
+  border-radius:10px;padding:12px;width:240px;box-shadow:0 6px 18px rgba(0,0,0,0.5)
+}
+.centered{width:360px;margin:50px auto;background:rgba(0,0,0,0.5);padding:18px;border-radius:8px}
+label{display:block;margin-top:8px}
+input{width:100%;padding:8px;margin-top:6px;border-radius:6px;border:1px solid rgba(255,255,255,0.08);background:transparent;color:#fff}
+button{margin-top:12px;padding:10px 12px;border-radius:8px;border:none;background:#111827;color:#fff;cursor:pointer}
+.btn{display:inline-block;margin-right:8px;padding:8px 12px;background:#0b1220;border-radius:6px;text-decoration:none;color:#fff}
+.small{font-size:13px;color:#bbb}
+.actions{display:flex;gap:8px;margin-top:8px}
